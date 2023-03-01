@@ -8,7 +8,7 @@ This is the official place for the documentation (how certain commands work, sta
 ## Latest Update:
 
 ## Important Pages:
-* Update Log
+* [Update Log](https://github.com/Tigerpoptart/HydrogenBot_PublicRepo/wiki/Update-Log)
 * Bug List
 * Planned Updates
 * Command List
